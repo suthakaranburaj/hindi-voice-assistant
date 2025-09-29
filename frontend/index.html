@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हिंदी वॉइस असिस्टेंट</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>हिंदी वॉइस असिस्टेंट</h1>
+            <p>हिंदी में बोलकर फाइल और फोल्डर बनाएं/मैनेज करें</p>
+        </header>
+
+        <div class="assistant-container">
+            <div class="voice-section">
+                <button id="startListening" class="voice-btn">
+                    <span>🎤 बोलना शुरू करें</span>
+                </button>
+                <div id="recordingStatus" class="status hidden">सुन रहा हूँ...</div>
+            </div>
+
+            <div class="command-section">
+                <h3>या टेक्स्ट कमांड दर्ज करें:</h3>
+                <div class="input-group">
+                    <input type="text" id="textCommand" placeholder="जैसे: डेस्कटॉप पर एक फाइल बनाओ" class="text-input">
+                    <button id="submitText" class="submit-btn">भेजें</button>
+                </div>
+            </div>
+
+            <div class="examples">
+                <h3>उदाहरण कमांड:</h3>
+                <ul>
+                    <li>"डेस्कटॉप पर एक फाइल बनाओ"</li>
+                    <li>"मेरा_फोल्डर नाम का फोल्डर बनाओ"</li>
+                    <li>"डेस्कटॉप पर टेस्ट नाम की फाइल बनाओ"</li>
+                    <li>"फाइल डिलीट करो"</li>
+                </ul>
+            </div>
+
+            <div id="result" class="result-section hidden">
+                <h3>परिणाम:</h3>
+                <div id="resultContent" class="result-content"></div>
+            </div>
+
+            <div id="error" class="error-section hidden">
+                <h3>त्रुटि:</h3>
+                <div id="errorContent" class="error-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
